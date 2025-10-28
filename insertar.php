@@ -12,7 +12,7 @@
 <body>
     <div class="ui container">
         <br>
-        <h1 class="hh1">Formulario de insertar usuarios</h1>
+        <h1 class="hh1">Formulario de insertar usuarioshahahahahahahhaha</h1>
             <form action="insertaru.php" class="ui form" method="POST">
             <div class="two fields">
                 <div class="field">
